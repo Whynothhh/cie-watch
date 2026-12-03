@@ -46,7 +46,8 @@
     "https://cie.nwsuaf.edu.cn/dtytz/tzgg/2a1fc0e5b2cb4aa49ce6bcbd39775536.htm": "2026-11-27",
     "https://cie.nwsuaf.edu.cn/dtytz/tzgg/a79ab25040524c8db87ef085bcbe829f.htm": "2026-11-30",
     "https://cie.nwsuaf.edu.cn/dtytz/tzgg/96ce7264766f456b9a1133e45be344e8.htm": "2026-12-01",
-    "https://cie.nwafu.edu.cn/dqgz/djgz/llxx/05e394859247477d872ffcd92e91183c.htm": "2026-12-02"
+    "https://cie.nwafu.edu.cn/dqgz/djgz/llxx/05e394859247477d872ffcd92e91183c.htm": "2026-12-02",
+    "https://cie.nwsuaf.edu.cn/dtytz/tzgg/814be209855b4997851c0c10bdbaa2bd.htm": "2026-12-02"
    }
   },
   "水建": {
@@ -153,9 +154,11 @@
     "https://jiaowu.nwsuaf.edu.cn/tzggB/5442cc62e53145da8778d13350f7bc79.htm": "2026-11-30",
     "https://jiaowu.nwsuaf.edu.cn/tzggB/7afc35988ccd40709a8d8c9642b55ce9.htm": "2026-11-30",
     "https://jiaowu.nwsuaf.edu.cn/tzggB/ec13067ff7084411b067665870be59cb.htm": "2026-12-01",
-    "https://jiaowu.nwsuaf.edu.cn/tzggB/4fbc778300ee4298880d2274a511c73c.htm": "2026-12-01"
+    "https://jiaowu.nwsuaf.edu.cn/tzggB/4fbc778300ee4298880d2274a511c73c.htm": "2026-12-01",
+    "https://jiaowu.nwsuaf.edu.cn/tzggB/3dd40a58895d466faed22b6f4e0c018f.htm": "2026-12-02",
+    "https://jiaowu.nwsuaf.edu.cn/tzggB/703d352fcc98493aa2895cfca4f6fdf6.htm": "2026-12-02"
    }
   }
  },
- "last_run": "2026-12-02 11:02"
+ "last_run": "2026-12-03 10:00"
 }
