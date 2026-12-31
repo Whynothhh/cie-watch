@@ -60,7 +60,8 @@
     "https://cie.nwsuaf.edu.cn/dtytz/tzgg/351d7a3f94ac42e98adb4f38c914e828.htm": "2026-12-21",
     "https://cie.nwsuaf.edu.cn/dtytz/tzgg/cac89868d7ce4e548b78d2c9e1e236b7.htm": "2026-12-22",
     "https://cie.nwafu.edu.cn/dqgz/djgz/llxx/bc68419336a74020b63dcfa4e6b5703b.htm": "2026-12-23",
-    "https://cie.nwsuaf.edu.cn/dtytz/tzgg/e7220b069c2446109e74d3d219907de1.htm": "2026-12-25"
+    "https://cie.nwsuaf.edu.cn/dtytz/tzgg/e7220b069c2446109e74d3d219907de1.htm": "2026-12-25",
+    "https://cie.nwsuaf.edu.cn/dtytz/tzgg/cd0cc74209424fc095ed6ea90331d00e.htm": "2026-12-31"
    }
   },
   "水建": {
@@ -202,5 +203,5 @@
    }
   }
  },
- "last_run": "2026-12-31 09:20"
+ "last_run": "2026-12-31 16:10"
 }
